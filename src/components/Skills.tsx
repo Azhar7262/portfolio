@@ -99,8 +99,30 @@ const CATEGORIES: CategoryDef[] = [
       { name: 'Terminal / CLI', iconName: 'Terminal', category: 'Tools', description: 'Daily command-line workflows and automation', concepts: ['SSH', 'Remote servers', 'Piping'], projects: ['All Cloud & AI Projects'], related: ['Linux', 'AWS CLI'], level: 'Advanced' },
     ],
   },
+  {
+    name: 'Testing & QA',
+    iconName: 'CheckCircle2',
+    description: 'Manual and regression testing, bug reproduction, and API validation.',
+    skills: [
+      { name: 'Manual Testing', iconName: 'CheckCircle2', category: 'Testing & QA', description: 'Manual test execution and exploratory testing', concepts: ['Test cases', 'Edge cases', 'Regression'], projects: ['UMS Internal Tools'], related: ['Debugging'], level: 'Advanced' },
+      { name: 'Regression Testing', iconName: 'CheckCircle2', category: 'Testing & QA', description: 'Re-testing after changes to confirm nothing broke', concepts: ['Regression suites', 'Smoke tests'], projects: ['UMS Internal Tools'], related: ['Manual Testing'], level: 'Advanced' },
+      { name: 'Bug Reproduction & Reporting', iconName: 'AlertCircle', category: 'Testing & QA', description: 'Reproduce, isolate, and document defects clearly', concepts: ['Repro steps', 'Logs', 'Triage'], projects: ['UMS Internal Tools'], related: ['Debugging'], level: 'Advanced' },
+      { name: 'REST API Testing (Postman)', iconName: 'Globe', category: 'Testing & QA', description: 'Validating REST APIs with Postman', concepts: ['Requests', 'Assertions', 'Environments'], projects: ['AWS-Powered AI Chatbot'], related: ['APIs'], level: 'Intermediate' },
+      { name: 'Data Validation', iconName: 'Database', category: 'Testing & QA', description: 'Validating and cleaning data inputs', concepts: ['Rules', 'Duplicates', 'Quality'], projects: ['CRM Duplicate Detection Tool'], related: ['SQL'], level: 'Advanced' },
+    ],
+  },
+  {
+    name: 'CRM & Marketing Automation',
+    iconName: 'Users',
+    description: 'CRM management, lead pipelines, and marketing automation.',
+    skills: [
+      { name: 'GoHighLevel (GHL)', iconName: 'Users', category: 'CRM & Marketing Automation', description: 'CRM platform for contacts, pipelines, and workflows', concepts: ['Contacts', 'Pipelines', 'Automations'], projects: ['UMS CRM Operations'], related: ['Workflow Automation'], level: 'Advanced' },
+      { name: 'CRM Management & Data Validation', iconName: 'Database', category: 'CRM & Marketing Automation', description: 'Managing and validating CRM data', concepts: ['Data quality', 'Dedup', 'Pipelines'], projects: ['UMS CRM Operations'], related: ['GoHighLevel (GHL)'], level: 'Advanced' },
+      { name: 'Workflow & Automation Setup', iconName: 'Zap', category: 'CRM & Marketing Automation', description: 'Building automated workflows and triggers', concepts: ['Triggers', 'Actions', 'Conditions'], projects: ['UMS CRM Operations'], related: ['GoHighLevel (GHL)'], level: 'Intermediate' },
+      { name: 'Duplicate Detection & Data Quality', iconName: 'Search', category: 'CRM & Marketing Automation', description: 'Detecting duplicate submissions and enforcing rules', concepts: ['Matching', 'Rules', 'Validation'], projects: ['CRM Duplicate Detection Tool'], related: ['Data Validation'], level: 'Advanced' },
+    ],
+  },
 ];
-
 export const Skills: React.FC<SkillsProps> = ({ theme }) => {
   const dark = theme === 'dark';
   const [activeCategory, setActiveCategory] = useState<string>('All');
