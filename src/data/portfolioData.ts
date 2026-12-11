@@ -13,7 +13,7 @@ export const PERSONAL_INFO = {
     "Full-Stack Builder",
     "Problem Solver"
   ],
-  summary: "Software Engineer and Developer with a Bachelor's in Computer Science (Software) and an AWS Certified Solutions Architect – Associate credential. Builds cloud-native and serverless applications in Python using AWS Lambda, DynamoDB, S3, IoT Core, Lex, and Rekognition, and delivers end-to-end projects from design to deployment. Uses modern developer tooling (Git, GitHub, VS Code, AWS CLI) and AI coding agents such as Claude Code and Freebuff to accelerate development, debugging, and documentation. Hands-on experience in cloud architecture, incident response, and Windows Server/network administration, plus proven team leadership. Seeking a Software Engineer or Developer role to build reliable, scalable software.",
+  summary: "Computer Science (Software) graduate and AWS Certified Solutions Architect - Associate with hands-on Python development, API work, and automation experience, seeking an Associate SDET role. Builds and debugs Python applications and AWS serverless solutions (Lambda, DynamoDB, S3, IoT Core, Lex), builds internal tools that validate and monitor data, and applies a troubleshooting-first mindset from IT support to find, reproduce, and document issues clearly. Experienced with the SDLC, Agile, Git/GitHub, Postman, CRM platforms including GoHighLevel (GHL), and AI coding agents (Claude Code, GitHub Copilot) used to speed up development, debugging, and documentation. Passionate about quality and eager to grow in UI and API test automation, manual and regression testing, and clear bug reporting.",
   aboutDetailed: [
     "I am Muhammad Azhar, a Software Engineer & Developer with a Bachelor's in Computer Science (Software) from AWKUM and an AWS Certified Solutions Architect – Associate credential. I build cloud-native and serverless applications in Python using AWS Lambda, DynamoDB, S3, IoT Core, Lex, and Rekognition, and deliver end-to-end projects from design to deployment.",
     "I work with modern developer tooling (Git, GitHub, VS Code, AWS CLI) and use AI coding agents such as Claude Code and Freebuff to accelerate development, debugging, and documentation. Alongside development, I bring hands-on experience in cloud architecture, incident response, and Windows Server/network administration (Active Directory, DNS/DHCP, TCP/IP, VPN).",
@@ -133,7 +133,9 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
       "Manage core networking infrastructure (TCP/IP, subnetting, routing, VPN) for reliable organizational connectivity",
       "Oversee IT asset management — tagging and tracking 60+ workstations for inventory and lifecycle control",
       "Evaluate and support deployment of endpoint monitoring tools to strengthen IT oversight and security posture",
-      "Develop and maintain internal web systems (LMS & employee portal) alongside IT operations"
+      "Develop and maintain internal web systems (LMS & employee portal) alongside IT operations",
+      "Designed a duplicate-detection tool for the validation department that flags duplicate submissions (SSN, name, address, and related fields) and enforces business rules, stored in a database",
+      "Work with CRM systems and GoHighLevel (GHL) to manage contacts and pipelines, support workflow automation, and keep CRM data clean, consistent, and validated"
     ],
     skills: ["Windows Server", "Active Directory", "DNS & DHCP", "Network Management", "IT Asset Management", "Endpoint Monitoring"],
     highlight: "Tagged and tracks 60+ workstations under a structured asset management and lifecycle control program."
