@@ -60,13 +60,14 @@ export const ResumeSection: React.FC<ResumeSectionProps> = ({ theme, onOpenResum
             </div>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
-              <button
-                onClick={onOpenResumeModal}
+              <a
+                href="/Muhammad_Azhar_Software_CV.pdf"
+                download="Muhammad_Azhar_Software_CV.pdf"
                 className="group flex items-center gap-2.5 rounded-xl bg-gradient-to-r from-primary-500 to-accent-500 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-primary-500/25 transition-all hover:-translate-y-0.5 hover:shadow-xl"
               >
                 <Download className="h-4 w-4" />
                 <span>Download Resume (PDF)</span>
-              </button>
+              </a>
 
               <button
                 onClick={onOpenResumeModal}

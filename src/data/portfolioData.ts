@@ -26,7 +26,7 @@ export const PERSONAL_INFO = {
   hometown: "Charsadda, KPK, Pakistan",
   linkedin: "https://linkedin.com/in/muhammad-azhar-khan",
   github: "https://github.com/muhammad-azhar-khan",
-  resumeDownloadUrl: "#resume-pdf",
+  resumeDownloadUrl: "/Muhammad_Azhar_Software_CV.pdf",
   availableForWork: true
 };
 
