@@ -300,6 +300,36 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       { name: "Version Control", level: 90, highlight: true, tags: ["Git"] }
     ]
   }
+  ,
+  {
+    name: "Testing & Quality Assurance",
+    iconName: "CheckCircle2",
+    description: "Manual and regression testing, bug reproduction, and API validation",
+    skills: [
+      { name: "Manual Testing", level: 90, highlight: true, tags: ["QA"] },
+      { name: "Regression Testing", level: 88, highlight: true, tags: ["QA"] },
+      { name: "Bug Reproduction & Reporting", level: 90, highlight: true, tags: ["QA"] },
+      { name: "Root-Cause Analysis", level: 88, tags: ["Debugging"] },
+      { name: "Data Validation", level: 86, tags: ["Quality"] },
+      { name: "REST API Testing (Postman)", level: 86, highlight: true, tags: ["API"] },
+      { name: "Test Documentation", level: 84, tags: ["Docs"] },
+      { name: "Python Test Automation (pytest)", level: 75, tags: ["Automation", "Learning"] },
+      { name: "UI/API Automation (Playwright, Selenium)", level: 70, tags: ["Automation", "Learning"] }
+    ]
+  },
+  {
+    name: "CRM & Marketing Automation",
+    iconName: "Users",
+    description: "CRM management, lead pipelines, and marketing automation",
+    skills: [
+      { name: "GoHighLevel (GHL)", level: 85, highlight: true, tags: ["CRM"] },
+      { name: "CRM Management & Data Validation", level: 86, highlight: true, tags: ["CRM"] },
+      { name: "Contact & Lead Management", level: 85, tags: ["Sales"] },
+      { name: "Sales Pipelines", level: 84, tags: ["Sales"] },
+      { name: "Workflow & Automation Setup", level: 84, tags: ["Automation"] },
+      { name: "Duplicate Detection & Data Quality", level: 86, highlight: true, tags: ["Data Quality"] }
+    ]
+  }
 ];
 
 export const CERTIFICATIONS: Certification[] = [
