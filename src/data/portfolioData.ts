@@ -542,7 +542,7 @@ export const KNOWLEDGE_BASE: KnowledgeItem[] = [
   },
   {
     keywords: ["skills", "technical skills", "technologies", "programming", "languages", "python", "networking"],
-    answer: "His technical skills include: IT Skills (IT Support & Helpdesk, Windows Server, Active Directory, DNS/DHCP, TCP/IP, Subnetting, Routing, VPN, IT Asset Management), Cloud & Serverless (AWS EC2, S3, Lambda, DynamoDB, RDS, IAM, VPC, Route 53, CloudFront, Elastic Beanstalk, CodeDeploy, IoT Core, Lex, Rekognition, QuickSight), Programming (Python with boto3/NumPy/Pandas, Java, C++, SQL, R), Developer Tools (Git, GitHub, VS Code, AWS CLI, Postman, Jupyter, Arduino IDE), AI Tools & Coding Agents (Claude Code, Freebuff, ChatGPT, GitHub Copilot, Gemini, Prompt Engineering), Software Engineering (SDLC, OOP, DSA, REST APIs), Web Development (HTML5, CSS3, Vercel), and DevOps (Agile Scrum/SAFe, CI/CD).",
+    answer: "His technical skills include: IT Skills (IT Support & Helpdesk, Windows Server, Active Directory, DNS/DHCP, TCP/IP, Subnetting, Routing, VPN, IT Asset Management), Cloud & Serverless (AWS EC2, S3, Lambda, DynamoDB, RDS, IAM, VPC, Route 53, CloudFront, Elastic Beanstalk, CodeDeploy, IoT Core, Lex, Rekognition, QuickSight), Programming (Python with boto3/NumPy/Pandas, Java, C++, SQL, R), Testing & Quality (Manual Testing, Regression Testing, Bug Reproduction & Reporting, Root-Cause Analysis, Data Validation, REST API Testing with Postman, Test Documentation, Python/pytest and Playwright/Selenium automation concepts), CRM & Marketing Automation (GoHighLevel/GHL, CRM Management & Data Validation, Contact & Lead Management, Sales Pipelines, Workflow & Automation Setup, Duplicate Detection & Data Quality), Developer Tools (Git, GitHub, VS Code, AWS CLI, Postman, Jupyter, Arduino IDE), AI Tools & Coding Agents (Claude Code, Freebuff, ChatGPT, GitHub Copilot, Gemini, Prompt Engineering), Software Engineering (SDLC, OOP, DSA, REST APIs), Web Development (HTML5, CSS3, Vercel), and DevOps (Agile Scrum/SAFe, CI/CD).",
     category: "Skills"
   },
   {
@@ -574,5 +574,11 @@ export const KNOWLEDGE_BASE: KnowledgeItem[] = [
     keywords: ["available", "hiring", "hire me", "available for work", "freelance", "full-time", "job offer"],
     answer: "Yes! Muhammad Azhar is actively seeking Software Engineer and Developer roles to build reliable, scalable software, and is also open to Cloud Engineer and IT positions — remote and on-site, globally.",
     category: "Career"
+  }
+  ,
+  {
+    keywords: ["testing", "qa", "manual testing", "regression", "bug", "postman", "playwright", "selenium", "pytest", "crm", "gohighlevel", "ghl", "duplicate detection"],
+    answer: "Muhammad Azhar has hands-on Testing & Quality experience: manual testing, regression testing, bug reproduction and reporting, root-cause analysis, data validation, REST API testing with Postman, and test documentation, plus Python/pytest and Playwright/Selenium automation concepts (learning). He also works with CRM & Marketing Automation: GoHighLevel (GHL), CRM management and data validation, contact and lead management, sales pipelines, workflow and automation setup, and duplicate detection and data quality (built a duplicate-detection tool for the validation department).",
+    category: "Skills"
   }
 ];
